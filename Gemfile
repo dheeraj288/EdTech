@@ -1,7 +1,7 @@
 source 'https://rubygems.org'
 git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
-ruby '2.7.5'
+ruby '3.0.6'
 
 # Bundle edge Rails instead: gem 'rails', github: 'rails/rails'
 gem 'rails', '~> 6.1.7'
@@ -47,13 +47,9 @@ gem 'bx_block_coupon_cg-1da92412', '0.0.1', require: 'bx_block_coupon_cg'
 gem 'bx_block_fedex_integration-c7604a00', '0.0.4', require: 'bx_block_fedex_integration'
 gem 'bx_block_dashboardguests', '0.1.1'
 gem 'bx_block_stripe_integration', '2.0.0'
-gem 'bx_block_dashboard_lite', '0.1.0', require: 'bx_block_dashboard'
 gem 'bx_block_dashboard-9a14cb77', '0.0.3', require: 'bx_block_dashboard'
 gem 'bx_block_profile_bio', '1.0.0'
-gem 'bx_block_stripe_integration', '2.0.0'
 gem 'bx_block_dashboard_lite', '0.1.0', require: 'bx_block_dashboard'
-gem 'bx_block_dashboard-9a14cb77', '0.0.3', require: 'bx_block_dashboard'
-gem 'bx_block_profile_bio', '1.0.0'
 gem 'bx_block_profile_lite', '0.1.1', require: 'bx_block_profile'
 gem 'bx_block_download', '0.1.0'
 gem 'bx_block_splitpayments', '0.1.0'
@@ -106,7 +102,6 @@ gem "active_admin_import"
 gem "aws-sdk-s3", require: false
 gem 'pdf-reader'
 gem 'rails-controller-testing'
-gem 'mini_magick'
 gem 'activeadmin-searchable_select'
 gem 'pdf_info'
 gem 'turbolinks'
